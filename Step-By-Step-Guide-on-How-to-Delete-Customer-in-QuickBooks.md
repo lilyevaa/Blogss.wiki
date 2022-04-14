@@ -6,7 +6,7 @@ The customer you want to delete has their account settled, and neither a credit 
 **Case 2- Leftover Balance**
 QuickBooks will sometimes prevent you from deleting customers who have some sort of balance left in their name. When this happens, QuickBooks displays a message that says, "This name has a balance or it is used in transactions; it cannot be deleted." Instead of deleting those customers, you can make them inactive in such cases.
 
-`Looking for assistance to <a href="https://dataservicesolutions.com/blog/heres-a-quick-way-to-delete-customer-in-quickbooks/">Delete Customer in QuickBooks</a>? Go through this blog for a detailed explanation or contact an expert for step-by-step instructions.  `
+`Looking for assistance to [url=https://dataservicesolutions.com/blog/heres-a-quick-way-to-delete-customer-in-quickbooks/]Delete Customer in QuickBooks[/url]? Go through this blog for a detailed explanation or contact an expert for step-by-step instructions.  `
 
 ## Method to Delete Customer In QuickBooks Desktop
 The method to delete customers is different for QuickBooks Desktop and Online versions. You can also delete multiple customers together or individually as per your preference. These are the steps you need to follow:- 
