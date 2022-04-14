@@ -1,12 +1,12 @@
 Inactive QuickBooks customers can frustrate many users as it makes it difficult to manage large data. Users add many customers to their books of accounts who eventually become inactive over time. QuickBooks allows users to remove customers' names from the list of accounts they became inactive in. Hiding the name allows you to keep the customer on file, whereas deleting their name removes them from QuickBooks. You can also clean up the list by merging similar or duplicated names. There are two different scenarios that users can run into when trying to delete an account:- 
 
 **Case 1- No Leftover Balance**
-The customer you want to delete has their account settled, and neither a credit nor a debit is left. In suchsituations,s you can directly delete those customers from the list of accounts.
+The customer you want to delete has their account settled, and neither a credit nor a debit is left. In such situations, you can directly delete those customers from the list of accounts.
 
 **Case 2- Leftover Balance**
 QuickBooks will sometimes prevent you from deleting customers who have some sort of balance left in their name. When this happens, QuickBooks displays a message that says, "This name has a balance or it is used in transactions; it cannot be deleted." Instead of deleting those customers, you can make them inactive in such cases.
 
-`Looking for assistance to [Delete Customer in QuickBooks](https://dataservicesolutions.com/blog/heres-a-quick-way-to-delete-customer-in-quickbooks/)? Go through this blog for a detailed explanation or contact an expert for step-by-step instructions.  `
+`Looking for assistance to <a href="https://dataservicesolutions.com/blog/heres-a-quick-way-to-delete-customer-in-quickbooks/">Delete Customer in QuickBooks</a>? Go through this blog for a detailed explanation or contact an expert for step-by-step instructions.  `
 
 ## Method to Delete Customer In QuickBooks Desktop
 The method to delete customers is different for QuickBooks Desktop and Online versions. You can also delete multiple customers together or individually as per your preference. These are the steps you need to follow:- 
