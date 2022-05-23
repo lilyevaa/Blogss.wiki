@@ -5,13 +5,13 @@ If you are unaware of how to [Convert Mac QuickBooks File to Windows](https://da
 ## Obstacles that you might face while switching from Mac to Windows 
 Are you unaware of the obstacles you might bear while switching from Mac to Windows? You have reached the right place. Below we have listed some of those issues; go through them so that you can easily convert from Mac to Windows without any interruptions:
 
-**1. Change in file format: **
+**1. Change in file format:**
 MacOS X and Windows OS X use different file formats. As a result, converting from Mac to Windows may cause several problems. Consequently, it might lead to data loss and cause severe damage to your data. Therefore, you must prepare a data backup before converting a Mac QuickBooks file to a Windows file to avoid such issues.
 
-**2. Take up a lot of time: **
+**2. Take up a lot of time:**
 There is no time limit because the time it takes to transfer a file from one operating system to another is entirely dependent on the file's size. As a result, it may obstruct ongoing work and, in some cases, raise the risk of a data breach while data is being transmitted.
 
-**3. Data Security Risk: **
+**3. Data Security Risk:**
 Data is the lifeblood and the most valuable asset for any successful business, and no company would ever consider putting it at risk. On the other hand, transferring data from one operating system to another could be dangerous. As a result, extra caution is required while attempting to convert a Mac QuickBooks file to a Windows file.
 
 **4. Issues with compatibility:**
